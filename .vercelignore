@@ -1,0 +1,16 @@
+﻿.env*
+*.sqlite*
+*.hash
+*.port
+*.log
+*.bat
+test-*.png
+node_modules
+.dev
+.dev-server
+.runtime
+dist
+.vercel
+
+asset-review/
+Zerolagg-Capabilities.pdf

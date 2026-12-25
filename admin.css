@@ -1,0 +1,218 @@
+﻿.owner {
+  font:
+    15px/1.6 "Inter Variable",
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.login {
+  max-width: 510px;
+  margin: 12vh auto;
+  padding: 25px;
+}
+.login h2 {
+  font-size: 52px;
+}
+.owner label {
+  display: block;
+  margin: 22px 0;
+  color: #ddd;
+}
+.owner input,
+.owner textarea,
+.owner select {
+  padding: 13px;
+  background: #161616;
+  border: 1px solid #414141;
+  text-transform: none;
+}
+.owner input[type="checkbox"] {
+  display: inline;
+  width: 18px;
+  vertical-align: middle;
+  margin: 0 12px 0 0;
+}
+.owner input[type="color"] {
+  height: 54px;
+}
+.dashboard {
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  min-height: 100vh;
+}
+.dashboard aside {
+  background: #121212;
+  padding: 30px;
+}
+.dashboard aside a,
+.login > a {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.dashboard nav {
+  align-items: stretch;
+  flex-direction: column;
+  gap: 3px;
+  margin: 28px 0;
+}
+.dashboard nav button {
+  text-align: left;
+  color: #bababa;
+  padding: 10px 12px;
+}
+.dashboard nav button[aria-pressed="true"] {
+  background: var(--blue);
+  color: white;
+}
+.panel {
+  padding: 0 6vw 8vh;
+  max-width: 1100px;
+}
+.bar {
+  position: sticky;
+  z-index: 2;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  background: #080808;
+  padding: 15px 0;
+  border-bottom: 1px solid #444;
+  margin-bottom: 22px;
+}
+.bar h3 {
+  margin: 6px auto 6px 0;
+}
+.bar span {
+  color: #b7c8ff;
+}
+.owner .cta {
+  height: 44px;
+  margin-right: 15px;
+  padding: 0 15px;
+}
+.owner summary {
+  font:
+    500 19px "Space Grotesk Variable",
+    sans-serif;
+  justify-content: space-between;
+  letter-spacing: 0;
+}
+.owner .fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 22px;
+}
+.owner article div {
+  margin-bottom: 14px;
+}
+.owner figure {
+  margin: 22px 0;
+}
+.owner img {
+  aspect-ratio: 1.65;
+}
+@media (max-width: 780px) {
+  .dashboard,
+  .owner .fields {
+    display: block;
+  }
+  .dashboard aside {
+    padding: 20px;
+  }
+  .dashboard nav {
+    margin: 12px 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2px;
+  }
+  .dashboard nav button {
+    font-size: 13px;
+    padding: 7px;
+  }
+  .bar h3 {
+    font-size: 24px;
+  }
+}
+.privatePreview {
+  background: #111;
+  color: #fff;
+}
+.privatePreview iframe {
+  width: 100%;
+  height: 80vh;
+  border: 1px solid #444;
+}
+.privatePreview select {
+  width: 190px;
+}
+.owner aside {
+  max-height: 100svh;
+  overflow: auto;
+}
+.owner figure a {
+  text-decoration: underline;
+}
+.dashboard.collapsed {
+  display: block;
+}
+.collapsed aside {
+  display: none;
+}
+.dashboard aside {
+  position: sticky;
+  top: 0;
+}
+.dashboard aside small {
+  margin: 18px 0;
+}
+.dashboard nav {
+  margin: 18px 0;
+}
+.dashboard nav button {
+  padding: 7px 11px;
+}
+.owner .toolLinks {
+  margin: 16px 0;
+}
+.owner .bar {
+  max-width: 100%;
+}
+.board {
+  overflow-x: auto;
+  max-width: 100%;
+  padding: 18px 0;
+}
+.pipeline,
+.calendar {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 280px;
+  gap: 10px;
+}
+.pipeline > div,
+.calendar > div {
+  background: #141418;
+  padding: 14px;
+  min-height: 130px;
+}
+.calendar {
+  grid-auto-flow: row;
+  grid-template-columns: repeat(7, minmax(110px, 1fr));
+}
+.calendar p,
+.pipeline p {
+  font-size: 13px;
+  margin: 7px 0;
+}
+.workspace select {
+  margin-bottom: 20px;
+}
+@media (max-width: 780px) {
+  .dashboard aside {
+    position: static;
+  }
+  .dashboard nav button {
+    padding: 6px 9px;
+  }
+}
